@@ -1,0 +1,143 @@
+:root {
+  /* ==========================================================================
+     QUANTARA — BEYOND SHOPPING | Futuristic Luxury Design Tokens
+     ========================================================================== */
+  
+  /* Obsidian Black Background System */
+  --color-bg-page: #08080c;
+  --color-bg-surface: #0f1017;
+  --color-bg-subtle: #151722;
+  --color-bg-card: rgba(18, 20, 29, 0.72);
+  --color-bg-card-hover: rgba(25, 28, 40, 0.88);
+
+  /* Electric Citron Signature Accent */
+  --color-primary: #ccff00;
+  --color-primary-hover: #b8e600;
+  --color-primary-soft: rgba(204, 255, 0, 0.1);
+  --color-primary-glow: rgba(204, 255, 0, 0.28);
+  --color-citron: #ccff00;
+  --color-citron-hover: #b5e600;
+  --color-citron-glow: rgba(204, 255, 0, 0.28);
+
+  /* Quantum Cyan Accent */
+  --color-cyan: #00f0ff;
+  --color-cyan-glow: rgba(0, 240, 255, 0.22);
+  --color-cyan-soft: rgba(0, 240, 255, 0.08);
+
+  /* Titanium Silver & Metallic Accents */
+  --color-silver: #cbd5e1;
+  --color-silver-light: #f8fafc;
+  --color-silver-dark: #64748b;
+
+  /* Pearl White & Titanium Typography */
+  --color-text-main: #f8fafc;
+  --color-text-secondary: #cbd5e1;
+  --color-text-muted: #94a3b8;
+  --color-text-light: #64748b;
+
+  /* Glassmorphic Borders & Highlights */
+  --color-border: rgba(255, 255, 255, 0.09);
+  --color-border-glow: rgba(204, 255, 0, 0.35);
+  --color-border-subtle: rgba(255, 255, 255, 0.05);
+
+  /* Semantic Feedback */
+  --color-success: #10b981;
+  --color-success-bg: rgba(16, 185, 129, 0.12);
+  --color-warning: #f59e0b;
+  --color-warning-bg: rgba(245, 158, 11, 0.12);
+  --color-danger: #ef4444;
+  --color-danger-bg: rgba(239, 68, 68, 0.12);
+
+  /* Typography System */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Border Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* Shadows & Illuminations */
+  --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 16px 40px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  --shadow-hover: 0 24px 60px rgba(0, 0, 0, 0.75), 0 0 25px rgba(204, 255, 0, 0.16);
+  --shadow-glow: 0 0 35px rgba(204, 255, 0, 0.22);
+  --shadow-device: 0 30px 70px -10px rgba(0, 0, 0, 0.9), 0 0 40px rgba(204, 255, 0, 0.12);
+
+  --transition-smooth: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: all 0.15s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: var(--font-sans);
+  color: var(--color-text-main);
+  background-color: var(--color-bg-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--color-bg-page);
+  color: var(--color-text-main);
+  background-image: 
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(204, 255, 0, 0.06), transparent),
+    radial-gradient(ellipse 60% 40% at 90% 80%, rgba(0, 240, 255, 0.04), transparent);
+  background-attachment: fixed;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  border: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Custom Futuristic Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #08080c;
+}
+::-webkit-scrollbar-thumb {
+  background: #232635;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ccff00;
+}
